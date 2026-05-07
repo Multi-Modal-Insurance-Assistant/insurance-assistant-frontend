@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Smoothly hide the native focus ring on click while keeping it for keyboard. */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+@media (max-width: 640px) {
+  /* Disable iOS auto-zoom on text inputs by ensuring 16px font-size baseline. */
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
